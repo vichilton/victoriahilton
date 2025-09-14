@@ -6,20 +6,20 @@
 
 ---
 
-### 🚀 Featured Projects
-- 📊 **Looker Studio E-commerce Dashboard**  
+### Featured Projects
+- **Looker Studio E-commerce Dashboard**  
    *Built an e-commerce performance dashboard in Looker Studio to track campaign spend, CTR, CPC, ROAS, and new-customer acquisition metrics.*  
    *Tools: Looker Studio, GA4, Meta Ads, Google Ads*  
 
-- 🛠 **BigQuery UA Data Storage & Analysis**  
+- **BigQuery UA Data Storage & Analysis**  
    *Implemented SQL pipelines to store and query historical Universal Analytics data after GA4 migration.*  
    *Tools: BigQuery, SQL*  
 
-- 🧪 **Forecasting Model in Python**  
+- **Forecasting Model in Python**  
    *Built a predictive model to project marketing ROI, helping validate strategy and guide budget allocation.*  
    *Tools: Python, Pandas, Scikit-learn*  
 
-- 📱 **Perfume_Duper App Prototype**  
+- **Perfume_Duper App Prototype**  
    *Flutter app with Firebase backend that recommends perfumes and dupes based on user-selected notes.*  
    *Tools: Flutter (Dart), Firebase Firestore*  
 
